@@ -1,2 +1,3 @@
-Ainun Ijlal
-D0223038
+-Ainun Ijlal
+-D0223038
+-prodi informatika
